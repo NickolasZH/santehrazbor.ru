@@ -9,32 +9,32 @@ slug: kalkulyator-vodonagrevatelya
 type: calculator
 script: calc-vodonagrevatel.js
 published: '2026-10-14'
-updated: 2026-11-30
-prices_checked: 2026-11-30
+updated: 2026-12-07
+prices_checked: 2026-12-07
 products:
   haier-es30v-d1:
     name: Haier ES30V-D1 30 л, 2 кВт
     price: 15300
     feature: 30 л, круглый, эмаль, магниевый анод, 2 кВт
     rating: 4.8
-    reviews: 730
+    reviews: 732
   thermex-fora-30:
     name: Thermex Fora 30 плоский, 2 кВт
-    price: 17124
+    price: 14523
     feature: 30 л, плоский, 2 кВт
     rating: 4.8
     reviews: 53
     bought: 94
   electrolux-gladius-30:
     name: Electrolux EWH 30 Gladius Inverter Grafit
-    price: 15184
+    price: 16782
     feature: 30 л, плоский, сухой ТЭН, анод, 2 кВт
     rating: 4.8
     reviews: 228
     bought: 690
   thermex-fora-50:
     name: Thermex Fora 50 плоский, нержавеющий бак
-    price: 20058
+    price: 17180
     feature: 50 л, плоский, нержавеющий бак, 2 кВт
     rating: 4.7
     reviews: 128
@@ -48,10 +48,10 @@ products:
     bought: 175
   haier-es80v-fd4:
     name: Haier ES80V-FD4 INOX 80 л
-    price: 17217
+    price: 19565
     feature: 80 л, плоский, нержавеющий бак, анод, 2 кВт
     rating: 4.8
-    reviews: 604
+    reviews: 607
   electrolux-gladius-80:
     name: Electrolux EWH 80 Gladius Inverter Grafit
     price: 23048
@@ -70,14 +70,14 @@ products:
     price: 23996
     feature: 100 л, плоский, нержавеющий бак, 2 кВт
     rating: 4.8
-    reviews: 604
+    reviews: 607
   edisson-er-100-v:
     name: Edisson ER 100 V 100 л, 1,5 кВт
     price: 9840
     feature: 100 л, круглый, эмаль, 1,5 кВт
     rating: 4.8
     reviews: 86
-    bought: 363
+    bought: 366
 ---
 
 # Калькулятор объёма водонагревателя

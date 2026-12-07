@@ -1,27 +1,102 @@
 {
-  "https://santehrazbor.ru/": "2026-11-30",
-  "https://santehrazbor.ru/smesitel-s-pityevoj-vodoj/": "2026-11-30",
-  "https://santehrazbor.ru/gigienicheskij-dush-kakoj-vybrat/": "2026-11-30",
-  "https://santehrazbor.ru/dushevaya-sistema-s-termostatom/": "2026-11-30",
-  "https://santehrazbor.ru/smesitel-dlya-kuhni-s-gibkim-izlivom/": "2026-11-30",
-  "https://santehrazbor.ru/kak-vybrat-smesitel-dlya-kuhni/": "2026-11-30",
-  "https://santehrazbor.ru/vstraivaemaya-dushevaya-sistema/": "2026-11-30",
-  "https://santehrazbor.ru/vstraivaemyj-gigienicheskij-dush/": "2026-11-30",
-  "https://santehrazbor.ru/smesitel-dlya-rakoviny-s-gigienicheskim-dushem/": "2026-11-30",
-  "https://santehrazbor.ru/termostaticheskij-smesitel/": "2026-11-30",
-  "https://santehrazbor.ru/vstraivaemyj-smesitel/": "2026-11-30",
-  "https://santehrazbor.ru/smesitel-dlya-vanny-s-dushem/": "2026-11-30",
-  "https://santehrazbor.ru/kartridzh-dlya-smesitelya/": "2026-11-30",
-  "https://santehrazbor.ru/iz-chego-delayut-smesiteli/": "2026-10-25",
-  "https://santehrazbor.ru/smesiteli/": "2026-11-30",
-  "https://santehrazbor.ru/gigienicheskie-dushi/": "2026-11-30",
-  "https://santehrazbor.ru/dushevye-sistemy/": "2026-11-30",
-  "https://santehrazbor.ru/o-proekte/": "2026-12-01",
-  "https://santehrazbor.ru/privacy/": "2026-12-01",
-  "https://santehrazbor.ru/kalkulyator-plitki/": "2026-11-30",
-  "https://santehrazbor.ru/kalkulyatory/": "2026-11-30",
-  "https://santehrazbor.ru/kalkulyator-zatirki/": "2026-11-30",
-  "https://santehrazbor.ru/kalkulyator-vodonagrevatelya/": "2026-11-30",
-  "https://santehrazbor.ru/techet-smesitel/": "2026-11-30",
-  "https://santehrazbor.ru/poddelka-grohe/": "2026-11-30"
+  "https://santehrazbor.ru/": {
+    "lastmod": "2026-12-07",
+    "sha256": "065ec8c62ed128424f0ead8d4bc2b4767d0a4d5c5debce9439512600e83c6293"
+  },
+  "https://santehrazbor.ru/smesitel-s-pityevoj-vodoj/": {
+    "lastmod": "2026-12-07",
+    "sha256": "63333f9158fa6abcb7b5991af486fecbb8509b87032b059362b397c0f22ce0d6"
+  },
+  "https://santehrazbor.ru/gigienicheskij-dush-kakoj-vybrat/": {
+    "lastmod": "2026-12-07",
+    "sha256": "fb1cd38a340a2dfaddb808aaf9b448c2c850a6e4224d0d500201191d5126ef22"
+  },
+  "https://santehrazbor.ru/dushevaya-sistema-s-termostatom/": {
+    "lastmod": "2026-12-07",
+    "sha256": "74fdd2818c8791dc5551e07b71017c0fc6f828acd6f403fc88be4f257c704179"
+  },
+  "https://santehrazbor.ru/smesitel-dlya-kuhni-s-gibkim-izlivom/": {
+    "lastmod": "2026-12-07",
+    "sha256": "5c59211da19b29e1895bd888afa7a088b9a42a627585de8e40aaa4d1e6d84c30"
+  },
+  "https://santehrazbor.ru/kak-vybrat-smesitel-dlya-kuhni/": {
+    "lastmod": "2026-12-07",
+    "sha256": "2cbf740ff1b8493ac46af006a9edfeedec480ed789bcfa5a29be4115f111631f"
+  },
+  "https://santehrazbor.ru/vstraivaemaya-dushevaya-sistema/": {
+    "lastmod": "2026-12-07",
+    "sha256": "759881203ca65d5233e70f7eccbf73fbe6684c8ae900bdcbb38e340178097fcc"
+  },
+  "https://santehrazbor.ru/vstraivaemyj-gigienicheskij-dush/": {
+    "lastmod": "2026-12-07",
+    "sha256": "cf4aabd91421e9f89e8d21720acb77b61ffd0b010fdc0dd996d6394ecb166ba1"
+  },
+  "https://santehrazbor.ru/smesitel-dlya-rakoviny-s-gigienicheskim-dushem/": {
+    "lastmod": "2026-12-07",
+    "sha256": "4c5e78d2a7d8720c81d0f4a558b167c32a1b3eea5685f4bae68266f46aaa1616"
+  },
+  "https://santehrazbor.ru/termostaticheskij-smesitel/": {
+    "lastmod": "2026-12-07",
+    "sha256": "01f1867b15df87fb4a7d78b74c36f6d5d38ecff9ff5e11ae9c807f5665f9f406"
+  },
+  "https://santehrazbor.ru/vstraivaemyj-smesitel/": {
+    "lastmod": "2026-12-07",
+    "sha256": "d274975a3cb8a3bd61260cf59b42f6be10e9e6270408a6f56dec0dc4795dbddc"
+  },
+  "https://santehrazbor.ru/smesitel-dlya-vanny-s-dushem/": {
+    "lastmod": "2026-12-07",
+    "sha256": "5e57ff427a4fa0e08f0eb865d49742a1320de019ef2bc559b80c891abbba6736"
+  },
+  "https://santehrazbor.ru/kartridzh-dlya-smesitelya/": {
+    "lastmod": "2026-12-07",
+    "sha256": "dc9a80788d064b202eca7a376fd45e43ffae8e8cca4830ecd88754a1f56a7c63"
+  },
+  "https://santehrazbor.ru/iz-chego-delayut-smesiteli/": {
+    "lastmod": "2026-10-25",
+    "sha256": "84f1e92cfb827288651bd9b1bff405e6644c306c593e597b6351f1734524e912"
+  },
+  "https://santehrazbor.ru/smesiteli/": {
+    "lastmod": "2026-12-07",
+    "sha256": "ce978fb0b94dd079324c57a32ce30a907baae69f2aaea6f53d3c24436c4b206d"
+  },
+  "https://santehrazbor.ru/gigienicheskie-dushi/": {
+    "lastmod": "2026-12-07",
+    "sha256": "72a9776fd693ea8bf04aeefc395820afa61872288971f4d889cf16829ef86f04"
+  },
+  "https://santehrazbor.ru/dushevye-sistemy/": {
+    "lastmod": "2026-12-07",
+    "sha256": "5a0622b92cd651178ee75c7ca0c80e4b8be4d5a76e96d4e681a8f6e52b874379"
+  },
+  "https://santehrazbor.ru/o-proekte/": {
+    "lastmod": "2026-12-07",
+    "sha256": "9d27669e234020aac05e79b502262be688ee2c98b81bcb5eff15656f9a90a8b5"
+  },
+  "https://santehrazbor.ru/privacy/": {
+    "lastmod": "2026-12-07",
+    "sha256": "a99eefb3b581ec8125e35f69a5c11b6b2f4ddb998b9b520982443e0f7bf748d5"
+  },
+  "https://santehrazbor.ru/kalkulyator-plitki/": {
+    "lastmod": "2026-12-07",
+    "sha256": "16e4a3c1b21ceecaeda0264682a6ce7c3abadb7a589f17d5c16534ab05440044"
+  },
+  "https://santehrazbor.ru/kalkulyatory/": {
+    "lastmod": "2026-12-07",
+    "sha256": "73e0d7b3125e7f68b6bdd0d11ff5bb92654823822fc50d6af53192fabf0e2f8b"
+  },
+  "https://santehrazbor.ru/kalkulyator-zatirki/": {
+    "lastmod": "2026-12-07",
+    "sha256": "9081082f7ef17300f8425c442b93aabe45cb5ec3b410ee4485ca8971d9fed035"
+  },
+  "https://santehrazbor.ru/kalkulyator-vodonagrevatelya/": {
+    "lastmod": "2026-12-07",
+    "sha256": "36a90abe152853bd437f65aceec54de80cc9b65cb87c10afbb644b24f0a4d4e6"
+  },
+  "https://santehrazbor.ru/techet-smesitel/": {
+    "lastmod": "2026-12-07",
+    "sha256": "6b485c87ca09644a272b027d0ab396e1548df049b5e48f2e6946a83edd312e88"
+  },
+  "https://santehrazbor.ru/poddelka-grohe/": {
+    "lastmod": "2026-12-07",
+    "sha256": "bc26af4fcb9d0a2586af3b3262ba1b05cdb6d7467e2a9a391e31906a8d761024"
+  }
 }

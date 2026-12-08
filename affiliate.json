@@ -848,5 +848,13 @@
     "erid": "5jtCeReNx12oak2tU53Weaa",
     "ad_label": "Реклама. ООО «Яндекс Маркет», ИНН 9704254424, erid: 5jtCeReNx12oak2tU53Weaa",
     "reward_rub_2026_11_03": 665
+  },
+  "damixa-aurora": {
+    "url": "https://market.yandex.ru/card/x/4511855633",
+    "aff_url": "https://market.yandex.ru/cc/Bkk7sH?erid=MvGzQC9JbZnS6fV7EXNzyARH",
+    "erid": "MvGzQC9JbZnS6fV7EXNzyARH",
+    "ad_label": "Реклама. ООО «Яндекс Маркет», ИНН 9704254424, erid: MvGzQC9JbZnS6fV7EXNzyARH",
+    "reward_rub_2026_12_08": 2029,
+    "ref_link_no_erid": "https://market.yandex.ru/cc/Bkk7sH"
   }
 }

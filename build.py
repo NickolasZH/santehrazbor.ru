@@ -421,7 +421,7 @@ def render_markdown(body_md, aff, used_labels, env, article_ctx):
         attrs, label, text = m.group(1), m.group(2), m.group(3)
         data = aff[label]
         url = build_aff_url(label, data)
-        cls = "btn" if text.strip().startswith("Смотреть цену") else ""
+        cls = "btn" if text.strip().startswith(("Смотреть цену", "Фото и цена")) else ""
         cls_attr = f' class="{cls}"' if cls else ""
         a = (f'<a{cls_attr} href="{url.replace("&", "&amp;")}" rel="{AFF_REL}" '
              f'target="_blank" data-product="{label}" data-place="text">{text}</a>')

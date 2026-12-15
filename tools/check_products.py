@@ -8,12 +8,15 @@
 Подробности — в tools/README.md. Только стандартная библиотека + PyYAML.
 """
 import argparse
+import atexit
 import gzip
 import http.cookiejar
 import html as htmllib
 import json
 import random
 import re
+import signal
+import subprocess
 import sys
 import time
 import urllib.error
@@ -39,10 +42,11 @@ HEADERS = {
     "Accept-Encoding": "gzip",
 }
 REGION = "Москва (по умолчанию)"
-PAUSE = (6.0, 10.0)      # пауза между запросами к Маркету, секунды
+PAUSE = (10.0, 15.0)    # пауза между запросами к Маркету, секунды
 TIMEOUT = 40
 CAPTCHA_RETRIES = 3         # повторов при капче
 CAPTCHA_PAUSE = (45.0, 75.0)
+CAPTCHA_STOP = 3            # подряд капч (карточек) -> прервать всю проверку
 RETRIES = 2              # повторов после первой неудачной попытки
 PRICE_APPLY_THRESHOLD = 0.10
 MIN_REVIEWS_FOR_RATING = 5  # как в build.py: при меньшем числе оценок рейтинг на сайте не выводится
@@ -75,16 +79,101 @@ _last_request = [0.0]
 
 
 def _polite_pause():
-    """Выдерживает паузу 6–10 с между любыми двумя запросами к Маркету."""
+    """Выдерживает паузу 10–15 с между любыми двумя запросами к Маркету."""
     wait = _last_request[0] + random.uniform(*PAUSE) - time.time()
     if wait > 0:
         time.sleep(wait)
     _last_request[0] = time.time()
 
 
+# ---- транспорт «chrome»: страницы грузит настоящий Chrome на home-server (Маркет не даёт ему капчу)
+VIA = ["socks"]  # "socks" | "chrome"
+CHROME_DIR = ".local/share/market-check"  # относительно $HOME на home-server
+HELPER_PY = "~/.venvs/shot/bin/python"
+_helper = [None]   # Popen persistent-помощника
+_chrome_started = [False]  # Chrome запустили мы, значит и закрывать нам
+
+
+def _ssh(cmd, timeout=90):
+    return subprocess.run(["ssh", "home-server", cmd], capture_output=True, text=True, timeout=timeout)
+
+
+def chrome_start():
+    """Запускает Chrome на home-server (если порт 9222 свободен) и копирует помощник."""
+    busy = _ssh("curl -s -m 5 127.0.0.1:9222/json/version").stdout.strip()
+    # [m] обязательна: иначе pgrep/pkill находит собственную ssh-команду
+    ours = _ssh('pgrep -f "user-data-dir=.*[m]arket-check/profile" | wc -l').stdout.strip()
+    if busy:
+        if ours == "0":
+            raise RuntimeError("порт 9222 на home-server занят Chrome с другим профилем; не трогаю")
+    else:
+        if ours != "0":
+            raise RuntimeError("Chrome market-check запущен, но порт 9222 не отвечает")
+        subprocess.run(
+            ["ssh", "home-server", "DISPLAY=:0 setsid nohup google-chrome "
+             "--user-data-dir=$HOME/" + CHROME_DIR + "/profile "
+             "--remote-debugging-port=9222 --remote-debugging-address=127.0.0.1 "
+             "--password-store=basic --use-mock-keychain --no-first-run --no-default-browser-check "
+             "</dev/null >/dev/null 2>&1 &"], timeout=30)
+        _chrome_started[0] = True
+        for _ in range(20):
+            time.sleep(2)
+            if _ssh("curl -s -m 5 127.0.0.1:9222/json/version").stdout.strip():
+                break
+        else:
+            raise RuntimeError("Chrome на home-server не ответил на порту 9222 за 40 с")
+    here = Path(__file__).with_name("market_chrome_helper.py")
+    subprocess.run(["scp", "-q", str(here), "home-server:" + CHROME_DIR + "/helper.py"],
+                   check=True, timeout=60)
+
+
+def chrome_stop():
+    """Закрывает помощника и (только если запускали сами) Chrome."""
+    h = _helper[0]
+    _helper[0] = None
+    if h is not None:
+        try:
+            h.stdin.close()
+            h.wait(timeout=10)
+        except Exception:  # noqa: BLE001
+            h.kill()
+    if _chrome_started[0]:
+        _chrome_started[0] = False
+        try:
+            _ssh('pkill -f "user-data-dir=.*[m]arket-check/profile"', timeout=30)
+        except Exception:  # noqa: BLE001
+            pass
+
+
+def _chrome_fetch(url):
+    if _helper[0] is None:
+        _helper[0] = subprocess.Popen(
+            ["ssh", "home-server", HELPER_PY + " ~/" + CHROME_DIR + "/helper.py"],
+            stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True, encoding="utf-8")
+    h = _helper[0]
+    h.stdin.write(json.dumps({"url": url}) + "\n")
+    h.stdin.flush()
+    line = h.stdout.readline()
+    if not line:
+        _helper[0] = None
+        raise RuntimeError("помощник на home-server завершился без ответа")
+    return json.loads(line)
+
+
+def _http_get_chrome(url):
+    r = _chrome_fetch(url)
+    if r.get("captcha"):
+        raise CaptchaError("Маркет показал капчу")
+    if r.get("error"):
+        raise RuntimeError(r["error"])
+    return r["status"], r["final_url"], r["html"], None
+
+
 def http_get(url, follow=True):
     """-> (status, final_url, text, location). Бросает исключение при сетевой ошибке."""
     _polite_pause()
+    if VIA[0] == "chrome":
+        return _http_get_chrome(url)
     req = urllib.request.Request(url, headers=HEADERS)
     opener = _opener_follow if follow else _opener_nofollow
     try:
@@ -279,6 +368,16 @@ def check_ref_link(link, expected_id):
     if not link:
         return None, "ссылка не задана"
     url = link
+    if VIA[0] == "chrome":
+        # браузер сам идёт по редиректам: целью считаем итоговый URL карточки
+        try:
+            _st, final, _t, _l = with_retries(http_get, url, True)
+        except Exception as e:  # noqa: BLE001
+            return None, f"ошибка проверки: {type(e).__name__}: {e}"
+        if "/card/" in (final or ""):
+            got = card_id(final)
+            return got == expected_id, f"-> id {got}"
+        return False, f"итоговый URL не карточка: {(final or '')[:100]}"
     try:
         for _ in range(5):
             status, _final, _t, loc = with_retries(http_get, url, False)
@@ -562,6 +661,38 @@ def apply_changes(arts, plan, today, checked=()):
     return done
 
 
+def run_checks(labels, aff, no_links):
+    """Проверяет карточки по порядку. Возвращает (entries, прервано_капчей)."""
+    entries = []
+    captcha_run = 0  # капч подряд; любой другой результат сбрасывает
+    for n, label in enumerate(labels, 1):
+        a = aff.get(label)
+        if not a:
+            entries.append({"label": label, "card": {"status": "error", "error": "нет в affiliate.json"},
+                            "ref": {"ok": None, "detail": "нет в affiliate.json"}})
+            captcha_run = 0
+            continue
+        exp_id = card_id(a.get("url"))
+        card = check_card(a["url"])
+        captcha_run = captcha_run + 1 if card.get("status") == "captcha" else 0
+        ref = {"ok": None, "detail": "ссылка не задана"}
+        affc = None
+        if not no_links:
+            ok, det = check_ref_link(a.get("ref_link_no_erid"), exp_id)
+            ref = {"ok": ok, "detail": det, "url": a.get("ref_link_no_erid")}
+            if a.get("aff_url"):
+                ok2, det2 = check_ref_link(a["aff_url"], exp_id)
+                affc = {"ok": ok2, "detail": det2}
+        entries.append({"label": label, "card_id": exp_id, "card": card, "ref": ref, "aff": affc})
+        print(f"[{n}/{len(labels)}] {label}: {card['status']}, "
+              f"доступен={card.get('available')}, цена={card.get('price')}, "
+              f"рейтинг={card.get('rating')}, оценок={card.get('reviews')}, "
+              f"купили={card.get('bought')}, ссылка={ref['ok']}", flush=True)
+        if captcha_run >= CAPTCHA_STOP:
+            return entries, True
+    return entries, False
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--apply", action="store_true", help="обновить front matter статей")
@@ -569,12 +700,19 @@ def main():
     ap.add_argument("--only", action="append", help="только эта метка (можно несколько раз)")
     ap.add_argument("--dry-run", action="store_true",
                     help="ничего не писать (ни статьи, ни снимок, ни отчёт), только вывод в консоль")
+    ap.add_argument("--via", choices=("socks", "chrome"), default="socks",
+                    help="транспорт: socks (urllib через туннель) или chrome (Chrome на home-server)")
     ap.add_argument("--no-links", action="store_true", help="не проверять партнёрские ссылки")
     args = ap.parse_args()
     if args.dry_run and args.apply:
         ap.error("--dry-run несовместим с --apply")
 
     sys.stdout.reconfigure(encoding="utf-8")
+    if args.via == "chrome":
+        VIA[0] = "chrome"
+        atexit.register(chrome_stop)
+        signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))
+        chrome_start()
     today = date.today().isoformat()
     aff = json.loads((ROOT / "affiliate.json").read_text(encoding="utf-8"))
     arts = read_articles()
@@ -594,28 +732,10 @@ def main():
     prev_items = (prev or {}).get("items", {})
     print(f"Товаров к проверке: {len(labels)}", flush=True)
 
-    entries = []
-    for n, label in enumerate(labels, 1):
-        a = aff.get(label)
-        if not a:
-            entries.append({"label": label, "card": {"status": "error", "error": "нет в affiliate.json"},
-                            "ref": {"ok": None, "detail": "нет в affiliate.json"}})
-            continue
-        exp_id = card_id(a.get("url"))
-        card = check_card(a["url"])
-        ref = {"ok": None, "detail": "ссылка не задана"}
-        affc = None
-        if not args.no_links:
-            ok, det = check_ref_link(a.get("ref_link_no_erid"), exp_id)
-            ref = {"ok": ok, "detail": det, "url": a.get("ref_link_no_erid")}
-            if a.get("aff_url"):
-                ok2, det2 = check_ref_link(a["aff_url"], exp_id)
-                affc = {"ok": ok2, "detail": det2}
-        entries.append({"label": label, "card_id": exp_id, "card": card, "ref": ref, "aff": affc})
-        print(f"[{n}/{len(labels)}] {label}: {card['status']}, "
-              f"доступен={card.get('available')}, цена={card.get('price')}, "
-              f"рейтинг={card.get('rating')}, оценок={card.get('reviews')}, "
-              f"купили={card.get('bought')}, ссылка={ref['ok']}", flush=True)
+    entries, aborted = run_checks(labels, aff, args.no_links)
+    if aborted:
+        print(f"STOP: капча {CAPTCHA_STOP} карточки подряд, проверка прервана", flush=True)
+        return 4
 
     # --- решения
     plan = {}

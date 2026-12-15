@@ -154,7 +154,7 @@ products:
 
 Остальные модели Grohe из наших статей:
 
-[[minitable:grohe-eurosmart-new-33556002,grohe-essence-24057001,grohe-bauflow-29328000,grohe-euphoria-260-26510000]]
+[[minitable:grohe-essence-24057001,grohe-bauflow-29328000,grohe-euphoria-260-26510000]]
 
 У большинства из них отзывов мало или нет, поэтому выбор основан на конструкции и данных карточки, и осмотр при получении особенно важен.
 

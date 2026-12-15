@@ -178,7 +178,7 @@ products:
 
 Чтобы не искать запчасти через несколько лет, берите бренд, у которого картриджи и буксы есть в продаже и указан артикул. У IDDIS, например, у сменных картриджа и кран-буксы указаны артикулы, а гарантия на картриджи — 3 года. Смесители из «Нашего выбора» в других статьях:
 
-[[minitable:lemark-minima-lm3805c,iddis-alborg-k56001c,milardo-rora-rorsb00m02,iddis-ray-raysbl2i10wa]]
+[[minitable:iddis-alborg-k56001c,milardo-rora-rorsb00m02,iddis-ray-raysbl2i10wa]]
 
 Подробнее — в статьях [«Как выбрать смеситель для кухни»](/kak-vybrat-smesitel-dlya-kuhni/) и [«Смеситель для ванны с душем»](/smesitel-dlya-vanny-s-dushem/).
 

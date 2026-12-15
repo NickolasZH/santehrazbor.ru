@@ -12,19 +12,10 @@ published: '2026-10-14'
 updated: 2026-12-07
 prices_checked: 2026-12-15
 products:
-  haier-es30v-d1:
-    name: Haier ES30V-D1 30 л, 2 кВт
-    price: 15300
-    feature: 30 л, круглый, эмаль, магниевый анод, 2 кВт
-    rating: 4.8
-    reviews: 732
-  thermex-fora-30:
-    name: Thermex Fora 30 плоский, 2 кВт
-    price: 14523
-    feature: 30 л, плоский, 2 кВт
-    rating: 4.8
-    reviews: 53
-    bought: 94
+  thermex-titaniumheat-30-v-slim:
+    name: Thermex TitaniumHeat 30 V Slim 30 л, 1,5 кВт
+    price: 7440
+    feature: 30 л, узкий круглый, эмаль, магниевый анод, 1,5 кВт
   electrolux-formax-50:
     name: Electrolux EWH 50 Formax, сухой ТЭН
     price: 19990

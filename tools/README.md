@@ -137,3 +137,12 @@
 Автоприменение цены/рейтинга/оценок отключается и запись уходит в «Требует решения», если: на карточке
 «Разобрали в магазине» (`main_sold_out`: цена и оценки тогда от других магазинов), в заголовке «N шт в упаковке»
 (`multipack`), цена отличается от прошлого снимка больше чем на `PRICE_JUMP_MAX` (40 %). Пропавший рейтинг из статьи не удаляется.
+
+## make_erid_api.py — erid и ссылка с маркировкой через API
+
+Получает erid для товара Маркета и создаёт реферальную ссылку с ним (замена сломанного `~/market-rewards/make_erid.py`).
+- Запуск из `site/`: `.venv/bin/python tools/make_erid_api.py <label> <url карточки> "<модель>" [--vid V] [--register | --erid ERID] [--write]`.
+- По умолчанию сухой прогон: печатает запросы (токен замаскирован), сеть не трогает. `--register` — реальные вызовы: `POST /marking` (креатив в ОРД, erid в `data.token`), затем `partner/link/create` (короткая ссылка `link.shortUrl`) и награда из `partner/link/info`. КАЖДЫЙ запуск с `--register` создаёт новый креатив в госреестре рекламы.
+- `--write` обновляет `affiliate.json[label]` (`aff_url`, `erid`, `ad_label`, `ref_link_no_erid`, `reward_rub_<ГГГГ_ММ_ДД>`; `url` и остальное сохраняются).
+- Токен — `YANDEX_AFF_TOKEN` (как в `check_products.py`). Вывод: JSON `{label, aff_url, erid, ad_label, ref_link_no_erid, short_url, reward_rub}`.
+- `--erid ERID` — креатив уже есть: `POST /marking` не вызывается, готовый erid идёт в `link/create`, награду и `--write` (реальные вызовы без `--register`). Если `POST` вернул 2xx, но erid не нашёлся в ответе (форма не подтверждена), сырой ответ печатается в stderr, а erid ищется в `GET /marking` по точному `description` (самый новый неархивный, до 10 страниц); не нашёлся — ошибка, повторно вслепую не регистрировать.

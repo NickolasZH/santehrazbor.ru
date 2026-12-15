@@ -12,6 +12,7 @@
 .venv/bin/python tools/check_products.py --only atoll-1713-gs   # одна метка (можно повторять флаг)
 .venv/bin/python tools/check_products.py --dry-run --only a,b   # без записи (статьи, снимок, отчёт), решения — в консоль; метки через запятую
 .venv/bin/python tools/check_products.py --limit 3          # первые N товаров (отладка)
+.venv/bin/python tools/check_products.py --via api            # цены/наличие/награда через API реферальной программы (токен YANDEX_AFF_TOKEN из ~/.config/santehrazbor-tokens.env; пауза 12-15 с, капчи нет; рейтинг, оценки и «купили» не трогает)
 .venv/bin/python tools/check_products.py --no-links         # не проверять партнёрские ссылки (быстрее)
 ```
 

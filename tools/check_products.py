@@ -13,6 +13,7 @@ import gzip
 import http.cookiejar
 import html as htmllib
 import json
+import os
 import random
 import re
 import signal
@@ -20,6 +21,7 @@ import subprocess
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import date, datetime
 from pathlib import Path
@@ -86,8 +88,125 @@ def _polite_pause():
     _last_request[0] = time.time()
 
 
+# ---- транспорт «api»: официальный API реферальной программы Маркета (без загрузки страниц, капчи нет)
+API_URL = "https://api.content.market.yandex.ru/v3/affiliate/partner/link/info"
+API_TOKEN_FILE = Path.home() / ".config" / "santehrazbor-tokens.env"
+API_PAUSE = (12.0, 15.0)   # меньше ~5 с между запросами API отвечает 429 «limited»
+API_TIMEOUT = 30
+API_LIMIT_WAIT = (30.0, 60.0)  # ожидание после 429/403
+API_LIMIT_RETRIES = 3
+_api_last = [0.0]
+
+
+def api_token():
+    """Токен из переменной окружения или из файла KEY=VALUE. Значение нигде не выводим."""
+    tok = os.environ.get("YANDEX_AFF_TOKEN", "").strip()
+    if not tok and API_TOKEN_FILE.exists():
+        for line in API_TOKEN_FILE.read_text(encoding="utf-8").splitlines():
+            k, sep, v = line.partition("=")
+            if sep and k.strip() == "YANDEX_AFF_TOKEN":
+                tok = v.strip().strip("\"'")
+    if not tok:
+        raise RuntimeError("нет YANDEX_AFF_TOKEN (ни в окружении, ни в файле токенов)")
+    return tok
+
+
+def api_link(a):
+    """Ссылка для запроса: ref_link_no_erid, иначе aff_url без query (?erid=...)."""
+    if a.get("ref_link_no_erid"):
+        return a["ref_link_no_erid"]
+    if a.get("aff_url"):
+        return a["aff_url"].split("?", 1)[0]
+    return None
+
+
+def _api_pause():
+    wait = _api_last[0] + random.uniform(*API_PAUSE) - time.time()
+    if wait > 0:
+        time.sleep(wait)
+    _api_last[0] = time.time()
+
+
+def _api_get(link, token):
+    """Один запрос -> (http_status, dict|None). Токен в ошибки не попадает."""
+    q = urllib.parse.urlencode({"url": link})
+    req = urllib.request.Request(f"{API_URL}?{q}", headers={"Authorization": f"OAuth {token}",
+                                                            "Accept": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=API_TIMEOUT) as resp:
+            code, body = resp.status, resp.read()
+    except urllib.error.HTTPError as e:
+        code, body = e.code, e.read()
+    try:
+        data = json.loads(body.decode("utf-8"))
+    except Exception:  # noqa: BLE001
+        data = None
+    return code, data
+
+
+def api_request(link, token):
+    """С паузами и повторами при 429/403. -> (http_status, dict|None)."""
+    for attempt in range(API_LIMIT_RETRIES + 1):
+        _api_pause()
+        code, data = _api_get(link, token)
+        if code not in (429, 403) or attempt == API_LIMIT_RETRIES:
+            return code, data
+        time.sleep(random.uniform(*API_LIMIT_WAIT))
+    return code, data
+
+
+def _api_int(v):
+    try:
+        return int(float(v))
+    except (TypeError, ValueError):
+        return None
+
+
+def parse_api(code, data):
+    """Ответ API -> (card dict, ref dict). rating/reviews/bought API не отдаёт (None = не проверялось)."""
+    card = {"url": None, "http_status": code, "status": "error", "error": None, "title": None,
+            "available": None, "price": None, "rating": None, "reviews": None, "bought": None,
+            "source": "api", "api": True, "reward": None, "reward_fixed": None}
+    if code == 200 and isinstance(data, dict) and data.get("status") == "OK":
+        card["title"] = data.get("title")
+        card["price"] = _api_int(data.get("price"))
+        stock = _api_int(data.get("stockAmount"))
+        card["available"] = None if stock is None else stock > 0
+        card["reward"] = _api_int(data.get("promise"))
+        card["reward_fixed"] = _api_int(data.get("fixedPromise"))
+        card["osku"] = data.get("osku")
+        card["status"] = "ok"
+        return card, {"ok": True, "detail": f"API: ссылка рабочая, osku {data.get('osku')}"}
+    if code == 200 or code in (400, 404):
+        # API ответил, но ссылку не принял: считаем её битой
+        msg = data.get("status") if isinstance(data, dict) else None
+        card["error"] = f"API: HTTP {code}, status {msg}"
+        return card, {"ok": False, "detail": f"API не принял ссылку: HTTP {code}, status {msg}"}
+    card["error"] = f"API: HTTP {code}"
+    return card, {"ok": None, "detail": f"ошибка проверки: API HTTP {code}"}
+
+
+def check_api(a):
+    """Одна карточка через API. -> (card, ref)."""
+    link = api_link(a)
+    if not link:
+        card, _ = parse_api(0, None)
+        card["error"] = "нет ссылки для API"
+        return card, {"ok": None, "detail": "ссылка не задана"}
+    try:
+        code, data = api_request(link, api_token())
+    except Exception as e:  # noqa: BLE001
+        card, _ = parse_api(0, None)
+        card["error"] = f"{type(e).__name__}"  # текст исключения не пишем: в нём может быть лишнее
+        return card, {"ok": None, "detail": f"ошибка проверки: {type(e).__name__}"}
+    card, ref = parse_api(code, data)
+    card["url"] = a.get("url")
+    ref["url"] = link
+    return card, ref
+
+
 # ---- транспорт «chrome»: страницы грузит настоящий Chrome на home-server (Маркет не даёт ему капчу)
-VIA = ["socks"]  # "socks" | "chrome"
+VIA = ["socks"]  # "socks" | "chrome" | "api"
 CHROME_DIR = ".local/share/market-check"  # относительно $HOME на home-server
 HELPER_PY = "~/.venvs/shot/bin/python"
 _helper = [None]   # Popen persistent-помощника
@@ -603,7 +722,7 @@ def decide(entry, fm_prod, prev, price_is_sum=False):
                     auto["rating"] = fmt_rating(r["rating"])
                 if r["reviews"] is not None and r["reviews"] != fm_prod.get("reviews"):
                     auto["reviews"] = r["reviews"]
-            elif (r["status"] == "ok" and fm_rating is not None
+            elif (r["status"] == "ok" and not r.get("api") and fm_rating is not None
                   and isinstance(fm_prod.get("reviews"), (int, float))
                   and fm_prod["reviews"] >= MIN_REVIEWS_FOR_RATING):
                 # рейтинг в статье не удаляем; на карточке нет блока оценок — решает человек
@@ -673,6 +792,12 @@ def run_checks(labels, aff, no_links):
             captcha_run = 0
             continue
         exp_id = card_id(a.get("url"))
+        if VIA[0] == "api":
+            card, ref = check_api(a)
+            entries.append({"label": label, "card_id": exp_id, "card": card, "ref": ref, "aff": None})
+            print(f"[{n}/{len(labels)}] {label}: {card['status']}, доступен={card.get('available')}, "
+                  f"цена={card.get('price')}, награда={card.get('reward')}, ссылка={ref['ok']}", flush=True)
+            continue
         card = check_card(a["url"])
         captcha_run = captcha_run + 1 if card.get("status") == "captcha" else 0
         ref = {"ok": None, "detail": "ссылка не задана"}
@@ -700,14 +825,16 @@ def main():
     ap.add_argument("--only", action="append", help="только эта метка (можно несколько раз)")
     ap.add_argument("--dry-run", action="store_true",
                     help="ничего не писать (ни статьи, ни снимок, ни отчёт), только вывод в консоль")
-    ap.add_argument("--via", choices=("socks", "chrome"), default="socks",
-                    help="транспорт: socks (urllib через туннель) или chrome (Chrome на home-server)")
+    ap.add_argument("--via", choices=("socks", "chrome", "api"), default="socks",
+                    help="транспорт: socks (urllib через туннель) chrome (Chrome на home-server) или api (API реферальной программы, без страниц)")
     ap.add_argument("--no-links", action="store_true", help="не проверять партнёрские ссылки")
     args = ap.parse_args()
     if args.dry_run and args.apply:
         ap.error("--dry-run несовместим с --apply")
 
     sys.stdout.reconfigure(encoding="utf-8")
+    if args.via == "api":
+        VIA[0] = "api"
     if args.via == "chrome":
         VIA[0] = "chrome"
         atexit.register(chrome_stop)
@@ -838,7 +965,18 @@ def main():
             continue
         arts_txt = ", ".join(a["path"].name for a, _ in usage[label])
         rkeys = sorted(k for k in (aff.get(label) or {}) if re.fullmatch(r"reward_rub_\d{4}_\d{2}_\d{2}", k))
-        if not rkeys:
+        if e["card"].get("api"):
+            # режим api: берём свежую награду из ответа API (affiliate.json не трогаем)
+            rw = e["card"].get("reward")
+            if rw is None:
+                if e["card"]["status"] != "ok":
+                    continue
+                line = f"- `{label}` ({arts_txt}): API не вернул награду"
+            elif rw == 0:
+                line = f"- `{label}` ({arts_txt}): награда 0 по данным API на {today} — заменить модель на аналог с наградой"
+            else:
+                continue
+        elif not rkeys:
             line = f"- `{label}` ({arts_txt}): награда не записана"
         elif aff[label][rkeys[-1]] == 0:
             d = rkeys[-1][len("reward_rub_"):].replace("_", "-")
@@ -847,7 +985,7 @@ def main():
             continue
         reward_lines.append(line)
         decide_lines.append(line)
-    md += ["", "## Награда 0 (по affiliate.json)", ""]
+    md += ["", "## Награда 0 (API в режиме --via api, иначе affiliate.json)", ""]
     md += reward_lines or ["Нет."]
     md += ["", "## Справочно", ""]
     md += info_lines or ["Нет."]

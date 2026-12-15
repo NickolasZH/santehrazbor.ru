@@ -1,0 +1,2418 @@
+{
+  "date": "2026-12-15",
+  "time": "2026-12-15T07:38:20",
+  "region": "Москва (по умолчанию)",
+  "applied": true,
+  "items": {
+    "atoll-1713-gs": {
+      "card_id": "6195816422",
+      "card": {
+        "url": "https://market.yandex.ru/card/kran-kombinirovannyy-atoll-1713-gs-oruzheynaya-stal-smesitel-dlya-kukhni-s-podklyucheniyem-k-filtru-pityevoy-vody-povorotnyy/6195816422",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для кухни atoll 1713-GS (оружейная сталь), с подключением к фильтру питьевой воды, поворотный",
+        "available": true,
+        "price": 7049,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 564,
+        "reward_fixed": 213,
+        "osku": 6195816422
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 6195816422",
+        "url": "https://market.yandex.ru/cc/BFZGUr"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "oute-t603s": {
+      "card_id": "102953351577",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-dlya-kukhni-moyki-s-gibkim-izlivom-i-filtrom-khrom-nerzhaveyka-t603s/102953351577",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для кухни (мойки) с гибким изливом и фильтром, нержавейка T603S.",
+        "available": true,
+        "price": 5784,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 715,
+        "reward_fixed": 443,
+        "osku": 102953351577
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102953351577",
+        "url": "https://market.yandex.ru/cc/BHmt9n"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "pragma-melpul-mel7": {
+      "card_id": "103663714422",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-dlya-kukhni-s-kanalom-dlya-filtrovannoy-vody-pragma-melpul-matovyy-khrom-mel7-m1jf026/103663714422",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для кухни с каналом для фильтрованной воды Pragma Melpul, матовый хром, MEL7. M1JF.026",
+        "available": true,
+        "price": 5087,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 256,
+        "reward_fixed": 298,
+        "osku": 103663714422
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103663714422",
+        "url": "https://market.yandex.ru/cc/BHmuPL"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "gross-aqua-3188611ssb": {
+      "card_id": "103639145584",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-dlya-kukhni-s-podklyucheniyem-k-filtru-vody-i-vydvizhnym-gibkim-izlivom-gross-aqua-neosteel-nerzhaveyushchaya-stal-matovaya-stal-chernyy-3188611ssb/103639145584",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для кухни с подключением к фильтру воды и выдвижным гибким изливом GROSS AQUA Сталь (Neosteel), нержавеющая сталь, матовая сталь, черный, 3188611SSB",
+        "available": true,
+        "price": 12726,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 524,
+        "reward_fixed": 195,
+        "osku": 103639145584
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103639145584",
+        "url": "https://market.yandex.ru/cc/BFZdp3"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "lemark-lm3071c": {
+      "card_id": "103834757087",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-dlya-kukhni-lemark-comfort/103834757087",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель Lemark Comfort кухни с подключением к фильтру с питьевой водой LM3071C-Gray",
+        "available": true,
+        "price": 16315,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1174,
+        "reward_fixed": 1415,
+        "osku": 103834757087
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103834757087",
+        "url": "https://market.yandex.ru/cc/Bae4jh"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "raglo-r816205": {
+      "card_id": "103775601559",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-raglo-dlya-kukhni-s-podklyucheniyem-k-filtru-r816205/103775601559",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель Raglo R81.62.05 для кухни, с подключением к фильтру, съёмный гибкий излив, с магнитным фиксатором, сатин",
+        "available": true,
+        "price": 19470,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 973,
+        "reward_fixed": 567,
+        "osku": 103775601559
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103775601559",
+        "url": "https://market.yandex.ru/cc/BFZg5W"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "iddis-rule-rulstlfi05": {
+      "card_id": "103207827799",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-dlya-kukhni-s-filtrom-stal-iddis-rule-rulstlfi05/103207827799",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для кухни с каналом для фильтрованной воды IDDIS Рул (Rule) RULSTLFi05 нержавеющая сталь",
+        "available": true,
+        "price": 15583,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 2093,
+        "reward_fixed": 692,
+        "osku": 103207827799
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103207827799",
+        "url": "https://market.yandex.ru/cc/BFZgUe"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "omoikiri-sinto-2-plus": {
+      "card_id": "103596965752",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-dlya-kukhni-omoikiri-sinto-2-plus-bn-wh-s-podklyucheniyem-filtra-i-gibkim-izlivom-2-v-1--nerzhaveyushchaya-stal--belyy-shlang/103596965752",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для кухни OMOIKIRI Sinto 2 Plus-BN-WH с подключением фильтра и гибким изливом 2 в 1 / нержавеющая сталь / белый шланг",
+        "available": true,
+        "price": 29888,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 2981,
+        "reward_fixed": 2032,
+        "osku": 103596965752
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103596965752",
+        "url": "https://market.yandex.ru/cc/BFZEA8"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "rossinka-x25-56": {
+      "card_id": "103209940786",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-rossinka-x25-56-s-gigiyenicheskim-dushem-s-ustanovkoy-na-unitaz/103209940786",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель Rossinka X25-56 с гигиеническим душем, с установкой на унитаз",
+        "available": true,
+        "price": 6170,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 276,
+        "reward_fixed": 626,
+        "osku": 103209940786
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103209940786",
+        "url": "https://market.yandex.ru/cc/BPhbru"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "iddis-ray-raysb00i08": {
+      "card_id": "103812659581",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-s-gigiyenicheskim-dushem-glyantsevyy-khrom-ray-iddis-raysb00i08/103812659581",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Гигиенический душ IDDIS Рэй (Ray) RAYSB00i08 с крючком для полотенца глянцевый хром",
+        "available": true,
+        "price": 9890,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1233,
+        "reward_fixed": 1043,
+        "osku": 103812659581
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103812659581",
+        "url": "https://market.yandex.ru/cc/BHpxxu"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "iddis-axes-005sbr0i08": {
+      "card_id": "5129354025",
+      "card": {
+        "url": "https://market.yandex.ru/card/vstraivayemyy-smesitel-s-gigiyenicheskim-dushem-khrom-glyantsevyy-iddis-005sbr0i08/5129354025",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Гигиенический душ IDDIS Аксес (Axes) 005SBR0i08 встраиваемый хром глянцевый",
+        "available": true,
+        "price": 8900,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1281,
+        "reward_fixed": 939,
+        "osku": 5129354025
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 5129354025",
+        "url": "https://market.yandex.ru/cc/BPhZPp"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "lemark-solo-lm7165c": {
+      "card_id": "103211710435",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-lemark-solo-lm7165c-s-gigiyenicheskim-dushem-vstraivayemyy/103211710435",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель Lemark Solo LM7165C с гигиеническим душем, встраиваемый",
+        "available": true,
+        "price": 10764,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 924,
+        "reward_fixed": 358,
+        "osku": 103211710435
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103211710435",
+        "url": "https://market.yandex.ru/cc/BFZtSg"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "lemark-yeti-lm7820c": {
+      "card_id": "102280536026",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-lemark-yeti-lm7820c-termostaticheskiy-s-gigiyenicheskim-dushem-vstraivayemyy/102280536026",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель Lemark Yeti LM7820C термостатический с гигиеническим душем, встраиваемый",
+        "available": true,
+        "price": 21371,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1831,
+        "reward_fixed": 745,
+        "osku": 102280536026
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102280536026",
+        "url": "https://market.yandex.ru/cc/BFZu22"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "ampm-func-f0h8f922": {
+      "card_id": "102575844718",
+      "card": {
+        "url": "https://market.yandex.ru/card/gigiyenicheskiy-dush-so-smesitelem-ampm-func-f0h8f922-chernyy-smesitel-polka-dlya-unitaza-leyka-dlya-bide-derzhatel-dlya-tualetnoy-bumagi-kryuchok-avtomaticheskoye-otklyucheniye---tekhnologiya-smart-lock-garantiya-10-let-germaniya/102575844718",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Гигиенический душ со смесителем AM.PM Func черный, с полкой, автоматическое отключение",
+        "available": true,
+        "price": 14829,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 3571,
+        "reward_fixed": 1268,
+        "osku": 102575844718
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102575844718",
+        "url": "https://market.yandex.ru/cc/BFZsBf"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "gappo-g7290": {
+      "card_id": "103211923600",
+      "card": {
+        "url": "https://market.yandex.ru/card/gigiyenicheskiy-dush-skrytogo-montazha-s-termostatom-gappo-g7290-khrom/103211923600",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Гигиенический душ скрытого монтажа с термостатом GAPPO G7290, хром",
+        "available": true,
+        "price": 16160,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1128,
+        "reward_fixed": 383,
+        "osku": 103211923600
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103211923600",
+        "url": "https://market.yandex.ru/cc/BFZuFZ"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "grohe-bauflow-29328000": {
+      "card_id": "4693892420",
+      "card": {
+        "url": "https://market.yandex.ru/card/vstraivayemyy-gigiyenicheskiy-dush-grohe-bauflow-29328000-vstraivayemyy-skrytogo-montazha-khrom-glyantsevyy-latun-rychazhnyy-smesitel-dlya-bide/4693892420",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Встраиваемый гигиенический душ Grohe BauFlow 29328000 встраиваемый, скрытого монтажа, хром, глянцевый, латунь, рычажный, смеситель для биде",
+        "available": true,
+        "price": 25319,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 3158,
+        "reward_fixed": 2296,
+        "osku": 4693892420
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4693892420",
+        "url": "https://market.yandex.ru/cc/BTKa2y"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "iddis-kero-kersbsti06": {
+      "card_id": "103789381574",
+      "card": {
+        "url": "https://market.yandex.ru/card/dushevaya-sistema-s-tropicheskim-dushem-i-izlivom-s-termostatom-khrom-glyantsevyy-kero-iddis-kersbsti06/103789381574",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Душевая система IDDIS Керо (Kero) KERSBSTi06 c тропическим душем, с изливом, с термостатом хром глянцевый",
+        "available": true,
+        "price": 21186,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 2846,
+        "reward_fixed": 3190,
+        "osku": 103789381574
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103789381574",
+        "url": "https://market.yandex.ru/cc/BFfde4"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "esko-stt2000": {
+      "card_id": "4322991373",
+      "card": {
+        "url": "https://market.yandex.ru/card/dushevaya-sistema-esko-stt2000-so-smesitelem-termostatom-i-polkoy-khrom/4322991373",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Душевая система ESKO STT2000 со смесителем-термостатом и полкой, хром",
+        "available": true,
+        "price": 22792,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 946,
+        "reward_fixed": 1162,
+        "osku": 4322991373
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4322991373",
+        "url": "https://market.yandex.ru/cc/BFfd4n"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "ampm-chic-termostat": {
+      "card_id": "4374529279",
+      "card": {
+        "url": "https://market.yandex.ru/card/dushevaya-sistema-s-tropicheskim-dushem-ampm-chic-so-smesitelem-termostat-so-stoporom-bezopasnosti-khrom/4374529279",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Душевая система с тропическим душем AM.PM Chic со смесителем, термостат со стопором безопасности, хром",
+        "available": true,
+        "price": 21031,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 3249,
+        "reward_fixed": 4879,
+        "osku": 4374529279
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4374529279",
+        "url": "https://market.yandex.ru/cc/BFfcVK"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "grohe-euphoria-260-26510000": {
+      "card_id": "103210077029",
+      "card": {
+        "url": "https://market.yandex.ru/card/dushevaya-sistema-grohe-euphoria-smartcontrol-260-mono-s-termostatom-dlya-vanny-khrom-26510000/103210077029",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Душевая система GROHE Euphoria SmartControl 260 MONO с термостатом для ванны, хром (26510000)",
+        "available": true,
+        "price": 118502,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 6000,
+        "reward_fixed": 3872,
+        "osku": 103210077029
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103210077029",
+        "url": "https://market.yandex.ru/cc/BFfe9Y"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "milardo-rora-rorbl4fm06": {
+      "card_id": "103210238874",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103210238874",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Душевая система Milardo Рора (Rora) RORBL4FM06 с тропическим душем черный матовый",
+        "available": true,
+        "price": 21770,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 2256,
+        "reward_fixed": 2256,
+        "osku": 103210238874
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103210238874",
+        "url": "https://market.yandex.ru/cc/BHrNDN"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "argo-pers": {
+      "card_id": "103212989336",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103212989336",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Душевая стойка ARGO перс с верхним душем и смесителем для ванны, латунь, покрытие хром / эмаль",
+        "available": null,
+        "price": null,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 1526,
+        "osku": 103212989336
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103212989336",
+        "url": "https://market.yandex.ru/cc/BHrEhG"
+      },
+      "aff": null,
+      "decisions": [
+        "не удалось определить наличие",
+        "не удалось извлечь цену"
+      ]
+    },
+    "wergrauf-3w-25g": {
+      "card_id": "102854424083",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102854424083",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Душевая система Wergrauf 3W-25G с тропическим душем 25х25 цвет золото",
+        "available": true,
+        "price": 12923,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 506,
+        "reward_fixed": 973,
+        "osku": 102854424083
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102854424083",
+        "url": "https://market.yandex.ru/cc/BHrKfd"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "iddis-ray-raywt3fi06": {
+      "card_id": "103206032851",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103206032851",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Душевая система IDDIS Рэй (Ray) RAYWT3Fi06 с тропическим душем белый матовый",
+        "available": true,
+        "price": 18503,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 2485,
+        "reward_fixed": 4558,
+        "osku": 103206032851
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103206032851",
+        "url": "https://market.yandex.ru/cc/BQZwXP"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "ampm-sunny-f0785c922": {
+      "card_id": "102142846634",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102142846634",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Душевая система с тропическим душем AM.PM Sunny, черная матовая, поворотный излив",
+        "available": true,
+        "price": 20914,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 5057,
+        "reward_fixed": 3575,
+        "osku": 102142846634
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102142846634",
+        "url": "https://market.yandex.ru/cc/BHrMUZ"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "lemark-linara-lm0415c": {
+      "card_id": "103209542772",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-lemark-linara-lm0415c-gray-dlya-kukhni-s-gibkim-izlivom/103209542772",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель Lemark Linara LM0415C-Gray для кухни с гибким изливом",
+        "available": true,
+        "price": 6220,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 415,
+        "reward_fixed": 347,
+        "osku": 103209542772
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103209542772",
+        "url": "https://market.yandex.ru/cc/BFgACU"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "rainsberg-gibkij-sinij": {
+      "card_id": "103178911624",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-dlya-kukhni--kukhonnyy-smesitel-rainsberg-s-gibkim-silikonovym-izlivom-siniy/103178911624",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для кухни / Кухонный смеситель Rainsberg с гибким силиконовым изливом синий",
+        "available": true,
+        "price": 5669,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 332,
+        "reward_fixed": 50,
+        "osku": 103178911624
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103178911624",
+        "url": "https://market.yandex.ru/cc/BFgAST"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "lemark-expert-lm5082s": {
+      "card_id": "102189441802",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-lemark-expert-lm5082s-blue-dlya-kukhni-s-gibkim-izlivom/102189441802",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель Lemark Expert LM5082S-Blue для кухни с гибким изливом",
+        "available": true,
+        "price": 6997,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 587,
+        "reward_fixed": 772,
+        "osku": 102189441802
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102189441802",
+        "url": "https://market.yandex.ru/cc/BFrdVA"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "iddis-duna-dunsbv0i08": {
+      "card_id": "4347492857",
+      "card": {
+        "url": "https://market.yandex.ru/card/vstraivayemyy-smesitel-s-gigiyenicheskim-dushem-s-zashchitnym-klapanom-glyantsevyy-khrom-duna-iddis-dunsbv0i08/4347492857",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Гигиенический душ IDDIS Дюна (Duna) DUNSBV0i08 встраиваемый с защитным клапаном глянцевый хром",
+        "available": true,
+        "price": 17810,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 2392,
+        "reward_fixed": 1879,
+        "osku": 4347492857
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4347492857",
+        "url": "https://market.yandex.ru/cc/BFg9jT"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "lemark-solo-lm7165bl": {
+      "card_id": "103211710430",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-lemark-solo-lm7165bl-s-gigiyenicheskim-dushem-vstraivayemyy/103211710430",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель Lemark Solo LM7165BL с гигиеническим душем, встраиваемый",
+        "available": true,
+        "price": 14069,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1529,
+        "reward_fixed": 1930,
+        "osku": 103211710430
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103211710430",
+        "url": "https://market.yandex.ru/cc/BFyZ42"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "shevanik-s6071": {
+      "card_id": "102664173070",
+      "card": {
+        "url": "https://market.yandex.ru/card/smesitel-dlya-rakoviny-s-gigiyenicheskim-dushem-shevanik-s6071-khrom/102664173070",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для раковины с гигиеническим душем Shevanik S6071 хром",
+        "available": true,
+        "price": 3702,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 563,
+        "reward_fixed": 627,
+        "osku": 102664173070
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102664173070",
+        "url": "https://market.yandex.ru/cc/BTKbYz"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "damixa-aurora": {
+      "card_id": "4511855633",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/4511855633",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для раковины в ванную Damixa Aurora, с гигиеническим душем, латунь, хром",
+        "available": true,
+        "price": 9675,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1457,
+        "reward_fixed": 1624,
+        "osku": 4511855633
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4511855633",
+        "url": "https://market.yandex.ru/cc/Bkk7sH"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "ampm-x-joy-f85a50000": {
+      "card_id": "102264496315",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102264496315",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для ванны AM.PM X-Joy, с термостатом, короткий поворотный излив 176 мм, хром",
+        "available": true,
+        "price": 15750,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 3657,
+        "reward_fixed": 3766,
+        "osku": 102264496315
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102264496315",
+        "url": "https://market.yandex.ru/cc/BFiRrR"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "esko-line-thermo": {
+      "card_id": "101862103247",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/101862103247",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель термостатический ESKO Line для ванны и душа, латунь",
+        "available": true,
+        "price": 6418,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 273,
+        "reward_fixed": 378,
+        "osku": 101862103247
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 101862103247",
+        "url": "https://market.yandex.ru/cc/BFiSDq"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "ampm-brava-shower": {
+      "card_id": "102309007918",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102309007918",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель термостатический для душа AM.PM Brava хром, картридж с термоэлементом, стопор безопасности",
+        "available": true,
+        "price": 12316,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1855,
+        "reward_fixed": 3295,
+        "osku": 102309007918
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102309007918",
+        "url": "https://market.yandex.ru/cc/BFiS4H"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "ampm-x-joy-f85a95600": {
+      "card_id": "103275992049",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103275992049",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Термостатический смеситель AM.PM X-Joy хром для ванны и душа встраиваемый, высокочувствительный термоэлемент",
+        "available": true,
+        "price": 15854,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 3681,
+        "reward_fixed": 2962,
+        "osku": 103275992049
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103275992049",
+        "url": "https://market.yandex.ru/cc/BFiTiQ"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "esko-t3054": {
+      "card_id": "103206712657",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103206712657",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель-термостат с изливом ESKO T3054 для душа и ванны хром",
+        "available": true,
+        "price": 10847,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 435,
+        "reward_fixed": 790,
+        "osku": 103206712657
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103206712657",
+        "url": "https://market.yandex.ru/cc/BFiSPt"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "zeta-br-840": {
+      "card_id": "101883984202",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/101883984202",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Термостатический смеситель для ванны и душа ZETA BR-840, хромированный",
+        "available": null,
+        "price": null,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 820,
+        "osku": 101883984202
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 101883984202",
+        "url": "https://market.yandex.ru/cc/BFiSem"
+      },
+      "aff": null,
+      "decisions": [
+        "не удалось определить наличие",
+        "не удалось извлечь цену"
+      ]
+    },
+    "iddis-duna-dungm02i74wa": {
+      "card_id": "4347377830",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/4347377830",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для ванны с термостатом IDDIS Дюна (Duna) DUNGM02i74WA графит матовый",
+        "available": true,
+        "price": 27710,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 3722,
+        "reward_fixed": 2924,
+        "osku": 4347377830
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4347377830",
+        "url": "https://market.yandex.ru/cc/BFiTMF"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "swedbe-platta": {
+      "card_id": "103209854282",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103209854282",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель встраиваемый Swedbe, для душа, латунь, встраиваемый, хром",
+        "available": true,
+        "price": 3748,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 412,
+        "osku": 103209854282
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103209854282",
+        "url": "https://market.yandex.ru/cc/BFq8uA"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "paini-arena-92cr690ft1lmkm": {
+      "card_id": "4678390477",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/4678390477",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Встраиваемый смеситель для душа и ванны Paini Arena 92CR690FT1LMKM С внутренней частью, латунный, рычажный, настенный, хром, глянцевый, с керамическим картриджем",
+        "available": true,
+        "price": 5563,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 693,
+        "reward_fixed": 726,
+        "osku": 4678390477
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4678390477",
+        "url": "https://market.yandex.ru/cc/BFq92i"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "grohe-bauloop-29042000": {
+      "card_id": "103211430886",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103211430886",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для душа GROHE BauLoop (внешняя и встраиваемая части), хром (29042000)",
+        "available": true,
+        "price": 10384,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 745,
+        "reward_fixed": 380,
+        "osku": 103211430886
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103211430886",
+        "url": "https://market.yandex.ru/cc/BFq8as"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "grohe-eurosmart-new-33556002": {
+      "card_id": "103210397051",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103210397051",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для душа GROHE Eurosmart New (внешняя и встраиваемая части), хром (33556002)",
+        "available": null,
+        "price": null,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 482,
+        "osku": 103210397051
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103210397051",
+        "url": "https://market.yandex.ru/cc/BFq8Sk"
+      },
+      "aff": null,
+      "decisions": [
+        "не удалось определить наличие",
+        "не удалось извлечь цену"
+      ]
+    },
+    "iddis-slide-slibl02i67": {
+      "card_id": "102284124942",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102284124942",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Встраиваемая душевая система IDDIS Слайд (Slide) SLIBL02i67 с тропическим душем черный матовый",
+        "available": true,
+        "price": 16909,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 2433,
+        "reward_fixed": 1784,
+        "osku": 102284124942
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102284124942",
+        "url": "https://market.yandex.ru/cc/BFq73S"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "timo-torne-sx-4319-03sm": {
+      "card_id": "103211976151",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103211976151",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Душевая система Timo \"Torne\" SX-4319/03SM, встроенный монтаж, латунь, чёрный цвет",
+        "available": true,
+        "price": 21766,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1099,
+        "reward_fixed": 1826,
+        "osku": 103211976151
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103211976151",
+        "url": "https://market.yandex.ru/cc/BFq8Lp"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "avs-elegant-4v1": {
+      "card_id": "5524532115",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/5524532115",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Встраиваемый душевой комплект скрытого монтажа AVS Элегант с тропическим душем и смесителем с изливом хром, латунь",
+        "available": true,
+        "price": 24480,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1998,
+        "reward_fixed": 1899,
+        "osku": 5524532115
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 5524532115",
+        "url": "https://market.yandex.ru/cc/BFq7ws"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "grohe-essence-24057001": {
+      "card_id": "6114322013",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/6114322013",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель однорычажный для душа GROHE Essence, круглая розетка, хром (24057001)",
+        "available": true,
+        "price": 13349,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1029,
+        "reward_fixed": 1162,
+        "osku": 6114322013
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 6114322013",
+        "url": "https://market.yandex.ru/cc/BHq7SQ"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "gappo-g1206-9": {
+      "card_id": "4545953650",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/4545953650",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для раковины скрытого монтажа Gappo G1206-9, оружейная сталь",
+        "available": true,
+        "price": 11323,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 450,
+        "reward_fixed": 172,
+        "osku": 4545953650
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4545953650",
+        "url": "https://market.yandex.ru/cc/BFq97n"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "hansen-h22055": {
+      "card_id": "103206474166",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103206474166",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для ванны и душа из латуни с лейкой и шлангом Hansen H22055 хром",
+        "available": true,
+        "price": 5753,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 518,
+        "reward_fixed": 536,
+        "osku": 103206474166
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103206474166",
+        "url": "https://market.yandex.ru/cc/BFqbbZ"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "ledeme-l2272": {
+      "card_id": "103207442436",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103207442436",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для ванны с поворотным длинным изливом 40 см, лейка 5 режимов латунь, хром, Ledeme L2272",
+        "available": true,
+        "price": 6691,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 357,
+        "reward_fixed": 410,
+        "osku": 103207442436
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103207442436",
+        "url": "https://market.yandex.ru/cc/BFqbnK"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "milardo-rora-rorsb00m02": {
+      "card_id": "102685704812",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102685704812",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для ванны и душа Milardo Рора (Rora) RORSB00M02 глянцевый хром",
+        "available": true,
+        "price": 7811,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 809,
+        "reward_fixed": 809,
+        "osku": 102685704812
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102685704812",
+        "url": "https://market.yandex.ru/cc/BFqdDY"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "rossinka-rs27-33": {
+      "card_id": "102270774954",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102270774954",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для ванны Rossinka Silvermix RS27-33, латунь, 5 режимов, с лейкой, серый, серебристый",
+        "available": true,
+        "price": 7233,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 319,
+        "reward_fixed": 413,
+        "osku": 102270774954
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102270774954",
+        "url": "https://market.yandex.ru/cc/BFqdyY"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "iddis-ray-raysbl2i10wa": {
+      "card_id": "102190670651",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102190670651",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для ванны с длинным изливом и керамическим дивертором IDDIS Рэй (Ray) RAYSBL2i10WA глянцевый хром",
+        "available": true,
+        "price": 10880,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1357,
+        "reward_fixed": 1148,
+        "osku": 102190670651
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102190670651",
+        "url": "https://market.yandex.ru/cc/BFqcGy"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "damixa-apollo": {
+      "card_id": "103626471002",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103626471002",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для ванной и душа Damixa Apollo с универсальным изливом и душевой набором, ручной душ, гарантия 10 лет, Дания",
+        "available": true,
+        "price": 12964,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 3010,
+        "reward_fixed": 2975,
+        "osku": 103626471002
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103626471002",
+        "url": "https://market.yandex.ru/cc/BLcoVE"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "grohe-bauloop-23602001": {
+      "card_id": "103210397075",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103210397075",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для ванны GROHE BauLoop, хром (23602001)",
+        "available": true,
+        "price": 11507,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 826,
+        "reward_fixed": 422,
+        "osku": 103210397075
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103210397075",
+        "url": "https://market.yandex.ru/cc/BFqdgy"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "kaiser-art35k": {
+      "card_id": "102205723300",
+      "card": {
+        "url": "https://market.yandex.ru/card/kartridzh-kaiser-f35-krasnyy-v-korobke-art35k-6230/102205723300",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Картридж KАISER art35K/6230, керамика, универсальный, красный",
+        "available": null,
+        "price": null,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 52,
+        "osku": 102205723300
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102205723300",
+        "url": "https://market.yandex.ru/cc/BFrYxo"
+      },
+      "aff": null,
+      "decisions": [
+        "не удалось определить наличие",
+        "не удалось извлечь цену"
+      ]
+    },
+    "frap-f51-8": {
+      "card_id": "102965867349",
+      "card": {
+        "url": "https://market.yandex.ru/card/kartridzh-na-nozhkakh-keramicheskiy-frap-f51-8-diametr-35-mm/102965867349",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Картридж Frap F51-8, универсальный, керамика/резина, двухцветный, 35мм",
+        "available": true,
+        "price": 386,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 50,
+        "reward_fixed": 76,
+        "osku": 102965867349
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102965867349",
+        "url": "https://market.yandex.ru/cc/BFrYrr"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "sedal-g51-35": {
+      "card_id": "103050467353",
+      "card": {
+        "url": "https://market.yandex.ru/card/kartridzh-dlya-smesitelya-sedal-g51-35-mm/103050467353",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Картридж для смесителей рычажного типа SEDAL-G51 35 мм керамический",
+        "available": true,
+        "price": 982,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 57,
+        "reward_fixed": 57,
+        "osku": 103050467353
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103050467353",
+        "url": "https://market.yandex.ru/cc/BFreqV"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "sedal-g50-1-d40": {
+      "card_id": "4518481355",
+      "card": {
+        "url": "https://market.yandex.ru/card/kartridzh-dlya-smesiteley-rychazhnogo-tipa-sedal-g50-1-d40-keramicheskiy/4518481355",
+        "http_status": 404,
+        "status": "error",
+        "error": "API: HTTP 404, status None",
+        "title": null,
+        "available": null,
+        "price": null,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": null
+      },
+      "ref": {
+        "ok": false,
+        "detail": "API не принял ссылку: HTTP 404, status None",
+        "url": "https://market.yandex.ru/cc/BFrZZa"
+      },
+      "aff": null,
+      "decisions": [
+        "не удалось получить карточку: API: HTTP 404, status None",
+        "партнёрская ссылка ведёт не на ту карточку (API не принял ссылку: HTTP 404, status None)"
+      ]
+    },
+    "gappo-g55-1": {
+      "card_id": "102900790539",
+      "card": {
+        "url": "https://market.yandex.ru/card/termostaticheskiy-kartridzh-gappo-g55-1-dlya-stoyki-g2490-g2491-g2491-6-i-dr-20-shlitsov-diametr-shtoka-76-mm/102900790539",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Термостатический картридж Gappo G55-1 (для стойки G2490, G2491, G2491-6 и др.), 20 шлицов, диаметр штока 7,6 мм",
+        "available": null,
+        "price": null,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 315,
+        "osku": 102900790539
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102900790539",
+        "url": "https://market.yandex.ru/cc/BFrZHa"
+      },
+      "aff": null,
+      "decisions": [
+        "не удалось определить наличие",
+        "не удалось извлечь цену"
+      ]
+    },
+    "grohe-47439000": {
+      "card_id": "103210066182",
+      "card": {
+        "url": "https://market.yandex.ru/card/termostaticheskiy-kartridzh-grohe-47439000/103210066182",
+        "http_status": 404,
+        "status": "error",
+        "error": "API: HTTP 404, status None",
+        "title": null,
+        "available": null,
+        "price": null,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": null
+      },
+      "ref": {
+        "ok": false,
+        "detail": "API не принял ссылку: HTTP 404, status None",
+        "url": "https://market.yandex.ru/cc/BFrZNa"
+      },
+      "aff": null,
+      "decisions": [
+        "не удалось получить карточку: API: HTTP 404, status None",
+        "партнёрская ссылка ведёт не на ту карточку (API не принял ссылку: HTTP 404, status None)"
+      ]
+    },
+    "lemark-minima-lm3805c": {
+      "card_id": "103211987030",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103211987030",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель Lemark Minima LM3805C для кухни поворотный излив, латунь, хром",
+        "available": null,
+        "price": null,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 675,
+        "osku": 103211987030
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103211987030",
+        "url": "https://market.yandex.ru/cc/BHriaH"
+      },
+      "aff": null,
+      "decisions": [
+        "не удалось определить наличие",
+        "не удалось извлечь цену"
+      ]
+    },
+    "iddis-alborg-k56001c": {
+      "card_id": "103211815685",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103211815685",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для кухни Альборг (Alborg) IDDIS K56001C латунь глянцевый хром",
+        "available": true,
+        "price": 6029,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 694,
+        "reward_fixed": 636,
+        "osku": 103211815685
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103211815685",
+        "url": "https://market.yandex.ru/cc/BHrjkL"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "bach-kuhnya-sus304": {
+      "card_id": "102196502049",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102196502049",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель Bach , кухонный, нержавеющая сталь, выдвижная лейка",
+        "available": true,
+        "price": 5402,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 225,
+        "reward_fixed": 1044,
+        "osku": 102196502049
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102196502049",
+        "url": "https://market.yandex.ru/cc/BHrkjQ"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "ampm-jump-f77v07100": {
+      "card_id": "103211600820",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103211600820",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для кухни AM.PM Jump, высокий поворотный излив 270 мм, стабилизирующий картридж",
+        "available": true,
+        "price": 7738,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 304,
+        "reward_fixed": 1617,
+        "osku": 103211600820
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103211600820",
+        "url": "https://market.yandex.ru/cc/BHrmji"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "lemark-soul-lm6008br": {
+      "card_id": "103209645561",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103209645561",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель Lemark Soul LM6008BR для кухни/раковины, латунь, черный/красный",
+        "available": true,
+        "price": 9881,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 836,
+        "reward_fixed": 1376,
+        "osku": 103209645561
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103209645561",
+        "url": "https://market.yandex.ru/cc/BHrnea"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "iddis-copter-copsbj0i05": {
+      "card_id": "103212239018",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103212239018",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для кухни IDDIS Коптер (Copter) COPSBJ0i05 глянцевый хром",
+        "available": true,
+        "price": 9791,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1014,
+        "reward_fixed": 1014,
+        "osku": 103212239018
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103212239018",
+        "url": "https://market.yandex.ru/cc/BHroUb"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "omoikiri-shinagawa-bn-bl": {
+      "card_id": "103209924964",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103209924964",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Смеситель для кухни OMOIKIRI Shinagawa-BN-BL с поворотным изливом / нержавеющая сталь/черный",
+        "available": true,
+        "price": 12788,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1275,
+        "reward_fixed": 2065,
+        "osku": 103209924964
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103209924964",
+        "url": "https://market.yandex.ru/cc/BHrpNw"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "almaes-leine-tvz-0810": {
+      "card_id": "103558192854",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103558192854",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Встраиваемая Душевая Система Со Смесителем И Тропическим Душем На 2 Потребителя Черная Матовая Leine TVZ-0810 ALMAes Латунь",
+        "available": true,
+        "price": 15202,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1552,
+        "reward_fixed": 2320,
+        "osku": 103558192854
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103558192854",
+        "url": "https://market.yandex.ru/cc/BHtq5T"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "damixa-scandinavian-pure-936520000": {
+      "card_id": "103052466664",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103052466664",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Душевая система Damixa Scandinavian Pure встраиваемая, с тропическим душем, с ручной лейкой, хром",
+        "available": true,
+        "price": 16650,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 4026,
+        "reward_fixed": 3861,
+        "osku": 103052466664
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103052466664",
+        "url": "https://market.yandex.ru/cc/BHtwHR"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "voda-vessel-3v1": {
+      "card_id": "103452695156",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103452695156",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Душевая система скрытого монтажа 3 в 1 VODA Vessel, нержавеющая сталь",
+        "available": true,
+        "price": 15212,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 654,
+        "reward_fixed": 657,
+        "osku": 103452695156
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103452695156",
+        "url": "https://market.yandex.ru/cc/BLcnTp"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "avs-beauty-n811-703-1": {
+      "card_id": "6074373343",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/6074373343",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Встраиваемый душевой комплект скрытого монтажа AVS Бьюти, с смесителем и изливом, оружейная сталь",
+        "available": true,
+        "price": 24017,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 1930,
+        "reward_fixed": 2717,
+        "osku": 6074373343
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 6074373343",
+        "url": "https://market.yandex.ru/cc/BHtzfK"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "almaes-khabur-tvz-0897": {
+      "card_id": "103205592681",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103205592681",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Встраиваемая Душевая Система Со Смесителем С Термостатом И Тропическим Душем На 3 Потребителя Черная Матовая Khabur TVZ-0897 ALMAes Латунь",
+        "available": true,
+        "price": 26918,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 2666,
+        "reward_fixed": 4434,
+        "osku": 103205592681
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103205592681",
+        "url": "https://market.yandex.ru/cc/BHu2rR"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "kaiser-6102-kran-buksa": {
+      "card_id": "103209725866",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103209725866",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Кран-букса KAISER 6102 (78) 20 шлицов",
+        "available": true,
+        "price": 1007,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 109,
+        "reward_fixed": 112,
+        "osku": 103209725866
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103209725866",
+        "url": "https://market.yandex.ru/cc/BQaZ6Y"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "gappo-g52-6": {
+      "card_id": "103014777787",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103014777787",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Кран-букса G52-6 Gappo для переключения душа, латунь, покрытие латунь, золотистая",
+        "available": null,
+        "price": null,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 43,
+        "osku": 103014777787
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103014777787",
+        "url": "https://market.yandex.ru/cc/BQae9Z"
+      },
+      "aff": null,
+      "decisions": [
+        "не удалось определить наличие",
+        "не удалось извлечь цену"
+      ]
+    },
+    "litokol-litochrom-evo-lle115": {
+      "card_id": "102215721755",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102215721755",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Цементно-полимерная затирка Литохром Лакшери ЭВО ЛЛЕ.115/Litochrom Luxury EVO 1-10 LLE.115 Cветло-серый, 2 кг",
+        "available": true,
+        "price": 802,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 45,
+        "reward_fixed": 80,
+        "osku": 102215721755
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102215721755",
+        "url": "https://market.yandex.ru/cc/BJFx9q"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "litokol-starlike-evo-1kg": {
+      "card_id": "102923017014",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102923017014",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Эпоксидная затирка LITOKOL STARLIKE ЭВО С.330 Серо-Голубой/STARLIKE EVO S.330 Blu Avio, 1 кг",
+        "available": true,
+        "price": 2276,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 167,
+        "reward_fixed": 199,
+        "osku": 102923017014
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102923017014",
+        "url": "https://market.yandex.ru/cc/BJFzDU"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "litokol-starlike-evo-2-5kg": {
+      "card_id": "102835836771",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102835836771",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Эпоксидный состав для укладки и затирки мозаики LITOKOL Starlike Evo S.115 2,5 кг Цвет: Серый шёлк",
+        "available": true,
+        "price": 4748,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 544,
+        "reward_fixed": 256,
+        "osku": 102835836771
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102835836771",
+        "url": "https://market.yandex.ru/cc/BJG2qr"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "haier-es30v-d1": {
+      "card_id": "4620936255",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/4620936255",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Haier Водонагреватель накопительный ES30V-D1, 30 литров, 2000 Вт, эмалированный бак, магниевый анод, LED-дисплей , защита от перегрева, shock proof, белый",
+        "available": true,
+        "price": 14449,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 1909,
+        "osku": 4620936255
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4620936255",
+        "url": "https://market.yandex.ru/cc/BJH3hx"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "thermex-fora-30": {
+      "card_id": "103554932385",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103554932385",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Водонагреватель накопительный THERMEX Fora 30",
+        "available": true,
+        "price": 15096,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 1631,
+        "osku": 103554932385
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103554932385",
+        "url": "https://market.yandex.ru/cc/BJH6Us"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "electrolux-gladius-30": {
+      "card_id": "102990757277",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102990757277",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Водонагреватель накопительный Electrolux EWH 30 Gladius Inverter Grafit",
+        "available": null,
+        "price": null,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 3141,
+        "osku": 102990757277
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102990757277",
+        "url": "https://market.yandex.ru/cc/BJH8Lp"
+      },
+      "aff": null,
+      "decisions": [
+        "не удалось определить наличие",
+        "не удалось извлечь цену"
+      ]
+    },
+    "thermex-fora-50": {
+      "card_id": "103554937836",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103554937836",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Водонагреватель накопительный электрический THERMEX Fora 50",
+        "available": true,
+        "price": 17864,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 1539,
+        "osku": 103554937836
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103554937836",
+        "url": "https://market.yandex.ru/cc/BJH9iM"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "electrolux-formax-50": {
+      "card_id": "103173893422",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/103173893422",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Водонагреватель ELECTROLUX EWH 50 Formax (сухой тэн)",
+        "available": true,
+        "price": 18422,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 2078,
+        "reward_fixed": null,
+        "osku": 103173893422
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 103173893422",
+        "url": "https://market.yandex.ru/cc/BJHB6Z"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "haier-es80v-fd4": {
+      "card_id": "4621244248",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/4621244248",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Haier Водонагреватель накопительный ES80V-FD4 INOX , 80 литров, два режима,1300/2000 Вт, нержавеющий бак, магниевый анод, защита от перегрева",
+        "available": true,
+        "price": 19565,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 2684,
+        "reward_fixed": 4122,
+        "osku": 4621244248
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4621244248",
+        "url": "https://market.yandex.ru/cc/BJHCJk"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "electrolux-gladius-80": {
+      "card_id": "102990757278",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/102990757278",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Водонагреватель накопительный Electrolux EWH 80 Gladius Inverter Grafit",
+        "available": null,
+        "price": null,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 4161,
+        "osku": 102990757278
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 102990757278",
+        "url": "https://market.yandex.ru/cc/BJHDJx"
+      },
+      "aff": null,
+      "decisions": [
+        "не удалось определить наличие",
+        "не удалось извлечь цену"
+      ]
+    },
+    "haier-es100v-c3": {
+      "card_id": "4620942094",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/4620942094",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Haier Водонагреватель накопительный ES100V-C3 ,100 литров, 1750 Вт, эмалированный бак, магниевый анод, защита от перегрева, shock proof, белый",
+        "available": null,
+        "price": null,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": null,
+        "reward_fixed": 2026,
+        "osku": 4620942094
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4620942094",
+        "url": "https://market.yandex.ru/cc/BJHEJv"
+      },
+      "aff": null,
+      "decisions": [
+        "не удалось определить наличие",
+        "не удалось извлечь цену"
+      ]
+    },
+    "haier-es100v-fd4": {
+      "card_id": "4621244249",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/4621244249",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Haier Водонагреватель накопительный ES100V-FD4 INOX,100 литров, два режима,1300/2000 Вт, нержавеющий бак, магниевый анод, защита от перегрева, белый",
+        "available": true,
+        "price": 23755,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 3647,
+        "reward_fixed": 3806,
+        "osku": 4621244249
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4621244249",
+        "url": "https://market.yandex.ru/cc/BJHFSF"
+      },
+      "aff": null,
+      "decisions": []
+    },
+    "edisson-er-100-v": {
+      "card_id": "4562757311",
+      "card": {
+        "url": "https://market.yandex.ru/card/x/4562757311",
+        "http_status": 200,
+        "status": "ok",
+        "error": null,
+        "title": "Накопительный электрический водонагреватель EDISSON ER 100 V ЭдЭ001798, белый",
+        "available": true,
+        "price": 9054,
+        "rating": null,
+        "reviews": null,
+        "bought": null,
+        "source": "api",
+        "api": true,
+        "reward": 868,
+        "reward_fixed": 866,
+        "osku": 4562757311
+      },
+      "ref": {
+        "ok": true,
+        "detail": "API: ссылка рабочая, osku 4562757311",
+        "url": "https://market.yandex.ru/cc/BJHGWw"
+      },
+      "aff": null,
+      "decisions": []
+    }
+  }
+}

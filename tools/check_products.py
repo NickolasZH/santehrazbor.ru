@@ -112,11 +112,12 @@ def api_token():
 
 
 def api_link(a):
-    """Ссылка для запроса: ref_link_no_erid, иначе aff_url без query (?erid=...)."""
-    if a.get("ref_link_no_erid"):
-        return a["ref_link_no_erid"]
+    """Ссылка для запроса: aff_url без query (?erid=...) — именно она стоит на сайте;
+    ref_link_no_erid только если aff_url нет (старые ref-ссылки местами дают 404 «Partner link not found»)."""
     if a.get("aff_url"):
         return a["aff_url"].split("?", 1)[0]
+    if a.get("ref_link_no_erid"):
+        return a["ref_link_no_erid"]
     return None
 
 
@@ -176,6 +177,12 @@ def parse_api(code, data):
         card["reward_fixed"] = _api_int(data.get("fixedPromise"))
         card["osku"] = data.get("osku")
         card["status"] = "ok"
+        if card["price"] is None and stock is None:
+            # цена и остаток пусты: у товара нет предложений на Маркете (товар в наличии без награды
+            # отдаёт цену и остаток, пустой только promise) -> считаем недоступным
+            card["available"] = False
+            card["no_offers"] = True
+            card["error"] = "API: нет предложений (цена и остаток пусты)"
         return card, {"ok": True, "detail": f"API: ссылка рабочая, osku {data.get('osku')}"}
     if code == 200 or code in (400, 404):
         # API ответил, но ссылку не принял: считаем её битой
@@ -971,7 +978,10 @@ def main():
             if rw is None:
                 if e["card"]["status"] != "ok":
                     continue
-                line = f"- `{label}` ({arts_txt}): API не вернул награду"
+                if e["card"].get("no_offers"):
+                    line = f"- `{label}` ({arts_txt}): нет предложений (цена и остаток пусты)"
+                else:
+                    line = f"- `{label}` ({arts_txt}): API не вернул награду"
             elif rw == 0:
                 line = f"- `{label}` ({arts_txt}): награда 0 по данным API на {today} — заменить модель на аналог с наградой"
             else:

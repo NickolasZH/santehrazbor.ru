@@ -42,7 +42,22 @@ class ParseApi(unittest.TestCase):
     def test_api_link(self):
         self.assertEqual(cp.api_link({"aff_url": "https://market.yandex.ru/cc/X?erid=1"}),
                          "https://market.yandex.ru/cc/X")
-        self.assertEqual(cp.api_link({"ref_link_no_erid": "R", "aff_url": "A?e=1"}), "R")
+        self.assertEqual(cp.api_link({"ref_link_no_erid": "R", "aff_url": "A?e=1"}), "A")
+        self.assertEqual(cp.api_link({"ref_link_no_erid": "R"}), "R")
+        self.assertIsNone(cp.api_link({}))
+
+    def test_no_offers(self):
+        card, ref = cp.parse_api(200, dict(OK, price=None, stockAmount=None, promise=None))
+        self.assertEqual(card["status"], "ok")
+        self.assertIs(card["available"], False)
+        self.assertIsNone(card["price"])
+        self.assertIn("нет предложений", card["error"])
+        self.assertTrue(ref["ok"])
+
+    def test_no_reward_with_offers_is_not_no_offers(self):
+        card, _ = cp.parse_api(200, dict(OK, promise=None))
+        self.assertIs(card["available"], True)
+        self.assertFalse(card.get("no_offers"))
 
 
 class Retry(unittest.TestCase):
@@ -84,6 +99,18 @@ class DecideNoneFields(unittest.TestCase):
         self.assertEqual(auto, {})
         self.assertEqual(dec, [])
         self.assertFalse(rm)
+
+    def test_no_offers_unavailable_then_remove(self):
+        card, ref = cp.parse_api(200, dict(OK, price=None, stockAmount=None, promise=None))
+        entry = {"label": "x", "card": card, "ref": ref, "aff": None}
+        fm = {"price": 9700, "rating": 4.8, "reviews": 120}
+        auto, dec, _i, rm = cp.decide(entry, fm, {})
+        self.assertEqual(auto, {"status": "unavailable"})
+        self.assertEqual(dec, ["нет в продаже"])
+        self.assertFalse(rm)
+        auto, dec, _i, rm = cp.decide(entry, dict(fm, status="unavailable"), {"x": {"card": card}})
+        self.assertTrue(rm)
+        self.assertFalse(any("цену" in d for d in dec))
 
     def test_price_change_only_price(self):
         card, ref = cp.parse_api(200, dict(OK, price=12000))

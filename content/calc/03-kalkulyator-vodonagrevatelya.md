@@ -10,7 +10,7 @@ type: calculator
 script: calc-vodonagrevatel.js
 published: '2026-10-14'
 updated: 2026-12-21
-prices_checked: 2026-12-21
+prices_checked: 2026-12-28
 products:
   thermex-titaniumheat-30-v-slim:
     name: Thermex TitaniumHeat 30 V Slim 30 л, 1,5 кВт

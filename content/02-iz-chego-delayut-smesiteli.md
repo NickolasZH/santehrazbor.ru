@@ -183,7 +183,7 @@ queries:
 
 Из нашей подборки [смесителей с краном для питьевой воды](/smesitel-s-pityevoj-vodoj/):
 
-[[minitable:atoll-1713-gs,gross-aqua-3188611ssb,raglo-r816205,iddis-rule-rulstlfi05]]
+[[minitable:atoll-1713-gs,gross-aqua-3188611ssb,iddis-rule-rulstlfi05]]
 
 ---
 

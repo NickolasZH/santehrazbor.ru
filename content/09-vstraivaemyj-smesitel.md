@@ -8,8 +8,8 @@ category: smesiteli
 seo_title: 'Встраиваемый смеситель — как выбрать, 7 моделей {{year}}'
 seo_description: 'Встраиваемый (скрытый) смеситель для душа и ванны: плюсы и минусы, как выбрать скрытую часть, картридж и комплект, на чём не экономить. 7 моделей от {{min_price}} ₽.'
 date: '2026-10-08'
-updated: 2026-12-07
-prices_checked: 2026-12-21
+updated: 2026-12-28
+prices_checked: 2026-12-28
 main_query: встраиваемый смеситель
 queries:
 - скрытый смеситель
@@ -26,6 +26,7 @@ picks:
 products:
   paini-arena-92cr690ft1lmkm:
     name: Paini Arena 92CR690FT1LMKM
+    status: unavailable
     subtitle: внутренняя часть в комплекте, картридж Nuovo Galatron, но отзывов нет
     type: ванна/душ (2 выхода)
     price: 5677
@@ -91,6 +92,7 @@ products:
     who: тем, кто делает ремонт и хочет получить готовый душевой комплект одним заказом, с самой длинной гарантией в подборке (10 лет на корпус, 5 на картридж).
   timo-torne-sx-4319-03sm:
     name: Timo Torne SX-4319/03SM
+    status: unavailable
     subtitle: душевая система с монтажной коробкой в комплекте
     type: душевая система (3 выхода)
     price: 21688

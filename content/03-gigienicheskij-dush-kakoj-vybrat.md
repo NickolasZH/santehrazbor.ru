@@ -8,8 +8,8 @@ category: gigienicheskie-dushi
 seo_title: "Гигиенический душ: какой выбрать в {{year}} — 8 моделей с разбором"
 seo_description: "Открытый, встраиваемый или с термостатом: как выбрать гигиенический душ и не устроить потоп. 8 моделей от {{min_price}} до {{max_price}} ₽ с плюсами и минусами по отзывам."
 date: 2026-10-07
-updated: 2026-12-21
-prices_checked: 2026-12-21
+updated: 2026-12-28
+prices_checked: 2026-12-28
 main_query: гигиенический душ какой выбрать
 queries:
   - гигиенический душ
@@ -51,7 +51,6 @@ products:
     who: съёмное жильё или быстрый вариант без ремонта, когда нужен душ, а не штроба в стене.
   iddis-ray-raysb00i08:
     name: IDDIS Ray RAYSB00i08
-    status: unavailable
     subtitle: открытый настенный с гарантией 10 лет
     type: настенный
     price: 9990
@@ -161,7 +160,7 @@ products:
     name: GAPPO G7290
     subtitle: термостат с регулировкой напора
     type: встраиваемый, термостат
-    price: 15921
+    price: 13523
     material: латунь
     feature: регулировка напора и температуры
     rating: 4.9

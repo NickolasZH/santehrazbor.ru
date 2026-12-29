@@ -864,5 +864,21 @@
     "erid": "MvGzQC9JbZnS6fV7F33vqW7q",
     "ad_label": "Реклама. ООО «Яндекс Маркет», ИНН 9704254424, erid: MvGzQC9JbZnS6fV7F33vqW7q",
     "reward_rub_2026_12_15": 1570
+  },
+  "smesico-smc-100": {
+    "url": "https://market.yandex.ru/card/x/102842449908",
+    "aff_url": "https://market.yandex.ru/cc/BxVeTN?erid=MvGzQC9JbZnS6fV9PXHgdztM",
+    "erid": "MvGzQC9JbZnS6fV9PXHgdztM",
+    "ad_label": "Реклама. ООО «Яндекс Маркет», ИНН 9704254424, erid: MvGzQC9JbZnS6fV9PXHgdztM",
+    "ref_link_no_erid": "https://market.yandex.ru/cc/BxVeTN",
+    "reward_rub_2026_12_29": 736
+  },
+  "almaes-turia-sdi-1808": {
+    "url": "https://market.yandex.ru/card/x/102145737125",
+    "aff_url": "https://market.yandex.ru/cc/BxVfuk?erid=MvGzQC9JbZnS6fV9PXHge139",
+    "erid": "MvGzQC9JbZnS6fV9PXHge139",
+    "ad_label": "Реклама. ООО «Яндекс Маркет», ИНН 9704254424, erid: MvGzQC9JbZnS6fV9PXHge139",
+    "ref_link_no_erid": "https://market.yandex.ru/cc/BxVfuk",
+    "reward_rub_2026_12_29": 1653
   }
 }
